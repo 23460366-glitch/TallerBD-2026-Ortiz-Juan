@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encargados - Control de Préstamos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Soporte y Servicios Tecnológicos</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="prestamos.html">Préstamos y Devoluciones</a></li>
+                <li><a href="equipos.html">Equipos</a></li>
+                <li><a href="solicitantes.html">Solicitantes</a></li>
+                <li><a href="encargados.html" class="activo">Encargados</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="tarjeta">
+            <h2>Registrar Encargado de Soporte</h2>
+            <form action="#" method="POST">
+                <div class="form-grid">
+                    <div class="campo">
+                        <label for="nombre">Nombre del Encargado *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Carlos Ruiz" required>
+                    </div>
+                    <div class="campo">
+                        <label for="rol">Rol en el Sistema</label>
+                        <select id="rol" name="rol">
+                            <option value="soporte" selected>Soporte (Operativo)</option>
+                            <option value="administrador">Administrador</option>
+                            <option value="consulta">Solo Consulta</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="acciones-form">
+                    <button type="submit">Guardar Encargado</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Personal Registrado</h2>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Rol</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Carlos Ruiz</td>
+                            <td>soporte</td>
+                            <td>
+                                <button class="btn-sm">Editar</button>
+                                <button class="btn-sm btn-peligro">Eliminar</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
